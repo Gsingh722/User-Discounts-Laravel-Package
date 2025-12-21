@@ -1,12 +1,12 @@
 {
-    "name": "vendor/user-discounts",
+    "name": "Gsingh722/user-discounts",
     "description": "Laravel package for user-level discounts with deterministic stacking",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
-            "name": "Developer",
-            "email": "developer@example.com"
+            "name": "Gaurav Singh",
+            "email": "gaurav.kumar7322@gmail.com"
         }
     ],
     "require": {
@@ -21,18 +21,18 @@
     },
     "autoload": {
         "psr-4": {
-            "Vendor\\UserDiscounts\\": "src/"
+            "Gsingh722\\UserDiscounts\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Vendor\\UserDiscounts\\Tests\\": "tests/"
+            "Gsingh722\\UserDiscounts\\Tests\\": "tests/"
         }
     },
     "extra": {
         "laravel": {
             "providers": [
-                "Vendor\\UserDiscounts\\UserDiscountServiceProvider"
+                "Gsingh722\\UserDiscounts\\UserDiscountServiceProvider"
             ]
         }
     },
