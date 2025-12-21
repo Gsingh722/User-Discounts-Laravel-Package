@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\UserDiscounts\Tests\Models;
+namespace Gsingh722\UserDiscounts\Tests\Models;
 
 use Illuminate\Database\Eloquent\Model;
 

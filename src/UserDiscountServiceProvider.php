@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\UserDiscounts;
+namespace Gsingh722\UserDiscounts;
 
 use Illuminate\Support\ServiceProvider;
 

@@ -1,10 +1,10 @@
 <?php
 
-namespace Vendor\UserDiscounts\Events;
+namespace Gsingh722\UserDiscounts\Events;
 
 use Illuminate\Foundation\Events\Dispatchable;
 use Illuminate\Queue\SerializesModels;
-use Vendor\UserDiscounts\Models\DiscountAudit;
+use Gsingh722\UserDiscounts\Models\DiscountAudit;
 
 class DiscountApplied
 {

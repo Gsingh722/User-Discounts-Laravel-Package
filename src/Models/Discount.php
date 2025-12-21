@@ -1,6 +1,6 @@
 <?php
 
-namespace Vendor\UserDiscounts\Models;
+namespace Gsingh722\UserDiscounts\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;

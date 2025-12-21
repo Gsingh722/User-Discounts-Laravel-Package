@@ -1,15 +1,15 @@
 <?php
 
-namespace Vendor\UserDiscounts\Services;
+namespace Gsingh722\UserDiscounts\Services;
 
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
-use Vendor\UserDiscounts\Events\DiscountAssigned;
-use Vendor\UserDiscounts\Events\DiscountRevoked;
-use Vendor\UserDiscounts\Events\DiscountApplied;
-use Vendor\UserDiscounts\Models\Discount;
-use Vendor\UserDiscounts\Models\UserDiscount;
-use Vendor\UserDiscounts\Models\DiscountAudit;
+use Gsingh722\UserDiscounts\Events\DiscountAssigned;
+use Gsingh722\UserDiscounts\Events\DiscountRevoked;
+use Gsingh722\UserDiscounts\Events\DiscountApplied;
+use Gsingh722\UserDiscounts\Models\Discount;
+use Gsingh722\UserDiscounts\Models\UserDiscount;
+use Gsingh722\UserDiscounts\Models\DiscountAudit;
 use Carbon\Carbon;
 
 class DiscountService

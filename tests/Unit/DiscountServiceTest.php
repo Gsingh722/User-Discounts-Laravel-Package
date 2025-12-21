@@ -1,15 +1,15 @@
 <?php
 
-namespace Vendor\UserDiscounts\Tests\Unit;
+namespace Gsingh722\UserDiscounts\Tests\Unit;
 
 use Orchestra\Testbench\TestCase;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Schema;
 use Illuminate\Database\Schema\Blueprint;
-use Vendor\UserDiscounts\Services\DiscountService;
-use Vendor\UserDiscounts\Models\Discount;
-use Vendor\UserDiscounts\Models\UserDiscount;
-use Vendor\UserDiscounts\UserDiscountServiceProvider;
+use Gsingh722\UserDiscounts\Services\DiscountService;
+use Gsingh722\UserDiscounts\Models\Discount;
+use Gsingh722\UserDiscounts\Models\UserDiscount;
+use Gsingh722\UserDiscounts\UserDiscountServiceProvider;
 use Carbon\Carbon;
 
 class DiscountServiceTest extends TestCase
@@ -34,7 +34,7 @@ class DiscountServiceTest extends TestCase
 
         $this->loadMigrationsFrom(__DIR__ . '/../../database/migrations');
         
-        config(['auth.providers.users.model' => \Vendor\UserDiscounts\Tests\Models\User::class]);
+        config(['auth.providers.users.model' => \Gsingh722\UserDiscounts\Tests\Models\User::class]);
     }
 
     public function test_apply_discount_respects_usage_cap()
