@@ -1,7 +1,7 @@
 {
-    "name": "Gsingh722/user-discounts",
+    "name": "gsingh722/user-discounts",
     "description": "Laravel package for user-level discounts with deterministic stacking",
-    "type": "library",
+    "type": "laravel-package",
     "license": "MIT",
     "authors": [
         {
@@ -36,6 +36,7 @@
             ]
         }
     },
-    "minimum-stability": "dev",
-    "prefer-stable": true
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    }
 }

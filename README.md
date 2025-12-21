@@ -4,8 +4,47 @@ A reusable Laravel package for managing user-level discounts with deterministic 
 
 ## Installation
 
+> **Note**: This package is not published to Packagist. 
+
+### Quick Install (Local Development)
+
+Add to your Laravel project's `composer.json`:
+
+```json
+{
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Gsingh722/User-Discounts-Laravel-Package"
+        }
+    ],
+    "require": {
+        "vendor/user-discounts": "dev-main"
+    }
+}
+```
+
+Then run:
 ```bash
-composer require vendor/user-discounts
+composer require gsingh722/user-discounts
+php artisan vendor:publish --tag=config
+php artisan migrate
+```
+
+### Install from Git Repository
+
+```json
+{
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Gsingh722/User-Discounts-Laravel-Package.git"
+        }
+    ],
+    "require": {
+        "vendor/user-discounts": "dev-main"
+    }
+}
 ```
 
 ## Features
