@@ -107,6 +107,47 @@ The package fires the following events:
 - `Gsingh722\UserDiscounts\Events\DiscountRevoked`
 - `Gsingh722\UserDiscounts\Events\DiscountApplied`
 
+## Testing
+
+The package includes **8 comprehensive unit tests** covering all critical functionality.
+
+### Run Unit Tests
+
+From the package directory:
+
+```bash
+cd /var/www/assessments/user-discount-laravel-package
+composer test
+```
+
+Or directly:
+```bash
+vendor/bin/phpunit
+```
+
+**Expected Output**: `OK (8 tests, 33 assertions)`
+
+### Test Requirements
+
+The tests use **MySQL** database. Make sure:
+- MySQL PDO extension is installed: `php-mysql` or `php8.4-mysql`
+- MySQL server is running
+- Database credentials are configured (or use defaults in test file)
+
+### Test Coverage
+
+The package includes unit tests for:
+- ✅ Usage cap enforcement (per-user limits)
+- ✅ Expired discount exclusion
+- ✅ Inactive discount exclusion
+- ✅ Revoked discount exclusion
+- ✅ Discount stacking logic
+- ✅ Max percentage cap enforcement
+- ✅ Fixed amount discounts
+- ✅ Idempotency verification
+
+**Test File**: `tests/Unit/DiscountServiceTest.php` (8 test methods)
+
 ### Verify Installation
 
 Check if package is installed:
